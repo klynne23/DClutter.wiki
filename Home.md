@@ -10,12 +10,12 @@ o    Entering new data
 -    Geocode post - Amanda
 -    Open map/leaflet – Amanda
 202-352-6785
+
 Kirthi - React framework and html wire frame
-Raf - Data/Excel
+
+Raf - Data/Excel *** Done ***
+
 Amanda - Open map and geocode
 
-***
 
-
-To populate the database with initial records: `npm run seed`
 
