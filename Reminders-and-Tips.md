@@ -1,1 +1,0 @@
-To populate the database with initial records: `npm run seed`
